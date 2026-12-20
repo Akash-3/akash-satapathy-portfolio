@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 150">
+<g fill="none" stroke="#24d5b2" stroke-width="2"><path d="M165 75h35m-7-6 7 6-7 6M365 75h35m-7-6 7 6-7 6M565 75h35m-7-6 7 6-7 6"/></g>
+<g fill="#15263b" stroke="#31546a"><rect x="5" y="40" width="160" height="70" rx="12"/><rect x="205" y="40" width="160" height="70" rx="12"/><rect x="405" y="40" width="160" height="70" rx="12"/><rect x="605" y="40" width="185" height="70" rx="12"/></g>
+<g fill="#24d5b2" text-anchor="middle" font-family="Segoe UI,Arial" font-size="19"><text x="85" y="82">Synthetic CSV</text><text x="285" y="82">Power Query</text><text x="485" y="72">Model / DAX</text><text x="485" y="94" font-size="14">Relationships</text><text x="697" y="82">Report pages</text></g>
+</svg>
