@@ -1,0 +1,4 @@
+:HL["/akash-satapathy-portfolio/_next/static/chunks/07.5vinsdg-n-.css","style"]
+:HL["/akash-satapathy-portfolio/_next/static/chunks/0ejz2abdy-8e9.css","style"]
+:HC["/",""]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}},"staleTime":300,"buildId":"yfcqRkczP5xsp6HgnN6ro"}
